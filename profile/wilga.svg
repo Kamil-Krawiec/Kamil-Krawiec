@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 104" width="440" height="104">
+<defs>
+<linearGradient id="bg" x2="1" y2=".3"><stop stop-color="#081820"/><stop offset="1" stop-color="#10333b"/></linearGradient>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#abecec" opacity=".14"/></pattern>
+</defs>
+<rect width="440" height="104" rx="16" fill="url(#bg)"/>
+<rect width="440" height="104" rx="16" fill="url(#grid)"/>
+<text x="24" y="34" font-family="Courier New,monospace" font-size="14" font-weight="bold" fill="#60f5cd">01 / SPEECH</text>
+<text x="23" y="76" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="bold" fill="#f3fcff">Wilga TTS</text>
+<rect x="312" y="47" width="5" height="10" rx="3" fill="#60f5cd" opacity="1.0"/><rect x="320" y="40" width="5" height="24" rx="3" fill="#60f5cd" opacity="0.87"/><rect x="328" y="29" width="5" height="46" rx="3" fill="#60f5cd" opacity="0.74"/><rect x="336" y="41" width="5" height="22" rx="3" fill="#60f5cd" opacity="0.61"/><rect x="344" y="21" width="5" height="62" rx="3" fill="#60f5cd" opacity="1.0"/><rect x="352" y="32" width="5" height="40" rx="3" fill="#60f5cd" opacity="0.87"/><rect x="360" y="44" width="5" height="16" rx="3" fill="#60f5cd" opacity="0.74"/><rect x="368" y="37" width="5" height="30" rx="3" fill="#60f5cd" opacity="0.61"/><rect x="376" y="24" width="5" height="56" rx="3" fill="#60f5cd" opacity="1.0"/><rect x="384" y="31" width="5" height="42" rx="3" fill="#60f5cd" opacity="0.87"/><rect x="392" y="41" width="5" height="22" rx="3" fill="#60f5cd" opacity="0.74"/><rect x="400" y="33" width="5" height="38" rx="3" fill="#60f5cd" opacity="0.61"/><rect x="408" y="43" width="5" height="18" rx="3" fill="#60f5cd" opacity="1.0"/><rect x="416" y="48" width="5" height="8" rx="3" fill="#60f5cd" opacity="0.87"/>
+</svg>

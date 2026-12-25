@@ -1,91 +1,80 @@
-<!--
-Profile README for: https://github.com/Kamil-Krawiec
--->
-
-<h1 align="center">Hi, I'm Kamil 👋</h1>
-<p align="center">
-  I build projects around <b>data engineering</b>, <b>automation</b> and <b>AI</b> — from quick prototypes to reproducible tools.
-  <br/>
-  Based in Wrocław, Poland.
-</p>
+[![Kamil Krawiec • Data Engineer • Kod Zero • Wrocław, Poland](profile/cover.svg)](https://kodzero.dev/)
 
 <p align="center">
-  <a href="https://kodzero.dev/">Website</a> •
-  <a href="https://github.com/Kamil-Krawiec">GitHub</a> •
-  <a href="https://www.linkedin.com/in/kamil-krawiec-wroclaw/">LinkedIn</a> •
-  <a href="mailto:kodzeroyt@gmail.com">kodzeroyt@gmail.com</a>
+  <a href="https://kodzero.dev/"><b>kodzero.dev</b></a>　 /　 <a href="https://www.youtube.com/@kod-zero-yt">YouTube</a>　 /　 <a href="https://kodzero.dev/blog">Blog</a>　 /　 <a href="https://www.linkedin.com/in/kamil-krawiec-wroclaw/">LinkedIn</a>　 /　 <a href="mailto:kodzeroyt@gmail.com">Email</a>
 </p>
 
-<p align="center">
-  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=Kamil-Krawiec&style=flat" />
-  <img alt="Python" src="https://img.shields.io/badge/Python-✔-informational" />
-  <img alt="Docker" src="https://img.shields.io/badge/Docker-✔-informational" />
-  <img alt="SQL" src="https://img.shields.io/badge/SQL-✔-informational" />
-  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-✔-informational" />
-</p>
+I build data pipelines at work and run a small AI lab at home. On **[Kod Zero](https://kodzero.dev/)**, I share what it takes to get a model running on my own hardware, how much it costs and where it breaks. I record in Polish.
 
----
+## Selected projects
 
-## 🚀 What I’m into
-- **Data pipelines & automation** (Docker-first, reproducible setups)
-- **Applied ML / optimization** (heuristics, multi-objective, experimentation)
-- **Developer-friendly tools** (simple APIs, good docs, CI)
+<table>
+<tr>
+<td width="50%" valign="top">
 
----
+[![Wilga TTS](profile/wilga.svg)](https://github.com/Kamil-Krawiec/wilga-tts-server)
 
-## ⭐ Featured projects
+Give an app or an AI agent a Polish or English voice. My community server exposes Wilga through the OpenAI Speech API and MCP.
 
-### 🔊 Piper OpenAI TTS HTTP Server
-**FastAPI service** that wraps Piper into an **OpenAI-compatible** `/v1/audio/speech` endpoint (local or Docker), with **on-demand voice downloads + caching**.  
-👉 Repo: https://github.com/Kamil-Krawiec/piper-tts-http-server
+[Source](https://github.com/Kamil-Krawiec/wilga-tts-server) · [Listen to samples](https://kodzero.dev/blog/wilga-tts)
 
----
+</td>
+<td width="50%" valign="top">
 
-### 🎓 Master’s thesis — Intelligent Data Generator (Data-filler)
-A tool to generate **synthetic data** tailored to database schemas (packaged + documented).  
-👉 Repo: https://github.com/Kamil-Krawiec/Data-filler  
-📦 PyPI: `intelligent-data-generator`
+[![Piper HTTP Server](profile/piper.svg)](https://github.com/Kamil-Krawiec/piper-tts-http-server)
 
----
+Run speech synthesis locally behind a FastAPI endpoint. The server downloads voices on first use and caches them for later requests.
 
-### 🧠 MS-RCPSP (Multi-Skill Resource-Constrained Project Scheduling)
-Optimization approach for **MS-RCPSP** using **Ant Colony Optimization (ACO)** and **NSGA-II** (multi-objective: cost vs duration).  
-👉 Repo: https://github.com/Kamil-Krawiec/MS-RCPSP
+[Source](https://github.com/Kamil-Krawiec/piper-tts-http-server) · [Train a voice](https://github.com/Kamil-Krawiec/piper-tts-training-workflow)
 
----
+</td>
+</tr>
+<tr>
+<td valign="top">
 
-## 🧰 Toolbox
-**Languages:** Python, SQL, C++, Java  
-**Data/ML:** pandas, NumPy, scikit-learn, Jupyter  
-**Backend:** FastAPI, REST APIs  
-**Ops:** Docker, GitHub Actions  
-**Databases:** SQL / PL/SQL
+[![Data Filler](profile/data.svg)](https://github.com/Kamil-Krawiec/Data-filler)
 
----
+Generate synthetic records from a database schema. I built this Python package for my master's thesis and added a web interface.
 
-## 📈 GitHub stats
+[Source](https://github.com/Kamil-Krawiec/Data-filler) · [Web UI](https://github.com/Kamil-Krawiec/data-filler-webui)
 
-<p align="center">
-  <img height="160" src="./profile/cards/stats.svg" />
-  <img height="160" src="./profile/cards/top-langs.svg" />
-</p>
+</td>
+<td valign="top">
 
-<p align="center">
-  <img height="170" src="./profile/cards/streak.svg" />
-</p>
+[![MS-RCPSP](profile/schedule.svg)](https://github.com/Kamil-Krawiec/MS-RCPSP)
 
-<p align="center">
-  <img src="./profile/cards/trophy.svg" />
-</p>
+How much would it cost to finish a project sooner? I used ant colony optimization and NSGA-II to explore schedules for teams with different skills.
 
-<p align="center">
-  <img src="./profile/cards/activity-graph.svg" />
-</p>
+[Source](https://github.com/Kamil-Krawiec/MS-RCPSP)
 
----
+</td>
+</tr>
+</table>
 
-## 🤝 Let’s connect
-If you want to collaborate (data tools, automation, ML experiments) — ping me:
-- 🌐 https://kodzero.dev/
-- 💼 https://www.linkedin.com/in/kamil-krawiec-wroclaw/
-- ✉️ kodzeroyt@gmail.com
+## Experience & education
+
+- **Big Data Specialist** · I build production pipelines, tune ETL jobs and work on data models. My main tools are Python, SQL and Docker.
+- **M.Sc. in Computer Engineering** · Wrocław University of Science and Technology, 2025. My [thesis research](https://github.com/Kamil-Krawiec/master-thesis) explored synthetic data generation using Python syntax trees and graphs.
+- **B.Eng. in Applied Computer Science** · Wrocław University of Science and Technology, 2024. My engineering project placed **second in CreatiWITy 2024**.
+
+[More about my work →](https://kodzero.dev/o-mnie)
+
+## Latest from Kod Zero
+
+<!-- kodzero:start -->
+**Videos**
+
+- [Chatboty vs Agenci AI: co naprawdę zmieniło się od 2023?](https://kodzero.dev/yt/2026-12-20-chatboty-vs-agenci-ai)
+- [Grok Bot, ale open source? Przetestowałem MausBota](https://kodzero.dev/yt/2026-11-29-openmausbot-alternatywa-grok-bot)
+
+**Articles**
+
+- [Wilga TTS – daj swojemu agentowi polski głos](https://kodzero.dev/blog/wilga-tts)
+- [Polskie TTS-y – porównaj głosy i wydajność](https://kodzero.dev/blog/polski-tts-porownanie)
+<!-- kodzero:end -->
+
+## On GitHub
+
+[![Public repositories, stars, forks and primary languages of original repositories](profile/github.svg)](https://github.com/Kamil-Krawiec?tab=repositories)
+
+<sub>Built with Python and SVG · [Daily refresh](https://github.com/Kamil-Krawiec/Kamil-Krawiec/actions/workflows/refresh.yml) · [How it works](scripts/README.md)</sub>
