@@ -13,10 +13,10 @@
 <text x="528" y="96" font-family="Courier New,monospace" font-size="18" font-weight="bold" fill="#60f5cd">FORKS</text>
 <text x="774" y="65" font-family="Arial,Helvetica,sans-serif" font-size="44" font-weight="bold" fill="#f3fcff">9</text>
 <text x="774" y="96" font-family="Courier New,monospace" font-size="18" font-weight="bold" fill="#60f5cd">LANGUAGES</text>
-<rect x="36.00" y="132" width="408.32" height="13" fill="#60f5cd"/><text x="36" y="184" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="bold" fill="#60f5cd">Python  11</text>
-<rect x="444.32" y="132" width="185.60" height="13" fill="#ffbd71"/><text x="282" y="184" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="bold" fill="#ffbd71">Java  5</text>
-<rect x="629.92" y="132" width="111.36" height="13" fill="#90aaff"/><text x="528" y="184" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="bold" fill="#90aaff">Jupyter Notebook  3</text>
-<rect x="741.28" y="132" width="222.72" height="13" fill="#e7a5ed"/><text x="774" y="184" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="bold" fill="#e7a5ed">Other  6</text>
+<rect x="36.00" y="132" width="428.31" height="13" fill="#60f5cd"/><text x="36" y="184" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="bold" fill="#60f5cd">Python  12</text>
+<rect x="464.31" y="132" width="178.46" height="13" fill="#ffbd71"/><text x="282" y="184" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="bold" fill="#ffbd71">Java  5</text>
+<rect x="642.77" y="132" width="107.08" height="13" fill="#90aaff"/><text x="528" y="184" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="bold" fill="#90aaff">Jupyter Notebook  3</text>
+<rect x="749.85" y="132" width="214.15" height="13" fill="#e7a5ed"/><text x="774" y="184" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="bold" fill="#e7a5ed">Other  6</text>
 <text x="36" y="228" font-family="Courier New,monospace" font-size="16" font-weight="bold" fill="#b7cfd5">Primary language per repository  /  Excludes forks and unclassified code</text>
 
 </svg>
